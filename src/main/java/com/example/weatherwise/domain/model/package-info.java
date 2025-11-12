@@ -1,0 +1,1 @@
+package com.example.weatherwise.domain.model;

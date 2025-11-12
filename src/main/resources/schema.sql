@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS weather (
+  id SERIAL PRIMARY KEY,
+  city VARCHAR(255),
+  temperature DOUBLE PRECISION,
+  humidity DOUBLE PRECISION
+);
+

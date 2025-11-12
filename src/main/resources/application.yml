@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+openweather:
+  apikey: ""
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/weatherwise
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+
