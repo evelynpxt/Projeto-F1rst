@@ -462,6 +462,44 @@ Prova Técnica **Desenvolvedor Java**
 🔗 GitHub: [github.com/seuusuario/weather-intelligence]
 
 
+# Weather Intelligence (Projeto de Provas Técnicas)
+
+## Problema
+
+
+## Arquitetura
+- Hexagonal (Ports & Adapters)
+- Spring Boot WebFlux
+- H2 (dev), Redis (cache)
+(Diagrama)
+
+## Como rodar localmente
+1. export OPENWEATHER_API_KEY=...
+2. docker-compose up --build
+3. acessar http://localhost:8080/swagger-ui.html
+
+## Endpoints principais
+- GET /api/v1/weather/insights?city=São Paulo&days=3
+- GET /api/v1/weather/forecast?city=...
+
+## Algoritmos e lógicas
+- agregação ponderada
+- probabilidade consolidada: 1 - Π(1 - p_i)
+- comfort index: fórmula
+- detecção de anomalias: z-score vs histórico
+
+## Testes
+- `mvn test` (unit + integration)
+- Meta: cobertura > 80%
+
+## Decisões técnicas
+- Por que WebFlux? ... (justifique)
+- Trade-offs: consistência vs frescor, taxa de chamadas a providers, custo de implantação.
+
+## Próximos passos / melhorias
+- integração com broker (Kafka) para eventos em tempo real
+- UI dashboard com gráficos (recharts)
+- modelo ML para previsão local
 
 
 
